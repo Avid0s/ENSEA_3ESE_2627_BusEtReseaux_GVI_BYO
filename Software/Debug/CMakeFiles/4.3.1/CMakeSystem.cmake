@@ -1,9 +1,9 @@
-set(CMAKE_HOST_SYSTEM "Linux-6.18.52-1-lts")
+set(CMAKE_HOST_SYSTEM "Linux-7.2.9-200.fc44.x86_64")
 set(CMAKE_HOST_SYSTEM_NAME "Linux")
-set(CMAKE_HOST_SYSTEM_VERSION "6.18.52-1-lts")
+set(CMAKE_HOST_SYSTEM_VERSION "7.2.9-200.fc44.x86_64")
 set(CMAKE_HOST_SYSTEM_PROCESSOR "x86_64")
 
-include("/home/avidos/ENSEA_3ESE_2627_BusEtReseaux_GVI_BSE/Software/cubeide-gcc.cmake")
+include("/home/Bilal/Documents/GitHub/ENSEA_3ESE_2627_BusEtReseaux_GVI_BYO/Software/cubeide-gcc.cmake")
 
 set(CMAKE_SYSTEM "Generic")
 set(CMAKE_SYSTEM_NAME "Generic")
