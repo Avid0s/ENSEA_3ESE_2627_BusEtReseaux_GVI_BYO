@@ -1,0 +1,6 @@
+# ninja log v7
+1	7	1797579654820534320	CMakeFiles/master_i2c.dir/Startup/startup_stm32l476rgtx.s.obj	949ee902e9a6a6ed
+1	9	1797579654823349418	CMakeFiles/master_i2c.dir/Sources/main.c.obj	d1f409d2208ddb9f
+2	12	1797579654824118295	CMakeFiles/master_i2c.dir/Sources/sysmem.c.obj	c174feb7fafad4d3
+1	19	1797579654823713826	CMakeFiles/master_i2c.dir/Sources/syscalls.c.obj	affc6f028e2151f2
+19	25	1797579654840622500	master_i2c.elf	f876f55293b5fc88
