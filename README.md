@@ -99,3 +99,8 @@ Nous nous sommes donc connectés sur l'usart2 et avons ensuite implémenté une 
 Nous avons établi la communication I2C entre le module et la STM32, vous pouver observer dans la capture ci-dessous en vert le signal SCL, et en jaune les données envoyées.\
 <img width="800" height="503" alt="scope_0" src="https://github.com/user-attachments/assets/596c34d5-32a8-4242-8246-9e00de723b69" />
 
+todo : explain
+Récuperation données du capteur
+<img width="2103" height="973" alt="Screenshot_20261218_120137" src="https://github.com/user-attachments/assets/443124e3-b55a-43f4-bc64-d021cf1b22ec" />
+
+
