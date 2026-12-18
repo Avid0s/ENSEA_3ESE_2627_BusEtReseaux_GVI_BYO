@@ -88,6 +88,14 @@ BMP280_U32_t bmp280_compensate_P_int32(BMP280_S32_t adc_P){
     return p;
 }
 ```
+### 2.2. Setup du STM32
 Nous avons pris l' I2C 2 et utilisons donc les pins PB10 (SCL) et PB11 (SDA) pour la communication I2C\
 <img width="903" height="789" alt="image" src="https://github.com/user-attachments/assets/7d928de9-7b60-44b8-9def-14822eca9672" />
+
+Nous nous sommes donc connectés sur l'usart2 et avons ensuite implémenté une boucle de printf pour vérifier le bon fonctionnement de la carte et l'affichage sur la console.\
+<img width="443" height="189" alt="image" src="https://github.com/user-attachments/assets/ee432fe6-62e6-40a8-9c90-2f41155f0ecc" />
+
+### 2.3. Communication I²C
+Nous avons établi la communication I2C entre le module et la STM32, vous pouver observer dans la capture ci-dessous en vert le signal SCL, et en jaune les données envoyées.\
+<img width="800" height="503" alt="scope_0" src="https://github.com/user-attachments/assets/596c34d5-32a8-4242-8246-9e00de723b69" />
 
